@@ -1,0 +1,7 @@
+{
+  "name": "AI Attendance & Occupancy System",
+  "description": "A cloud-based AI system for face-recognition attendance, real-time hall occupancy tracking, and automated email alerts.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
